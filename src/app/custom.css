@@ -1,0 +1,10 @@
+/* src/app/custom.css */
+.nav-bar-colour {
+    color: #f8f8f8 !important; /* override bootstrap */
+    background-color: #111 !important;
+  }
+  
+a {
+    text-decoration: none !important;
+    color: black !important;
+}
